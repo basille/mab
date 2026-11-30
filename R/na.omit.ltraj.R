@@ -22,6 +22,7 @@
 #' @return An \code{ltraj} object, without missing locations or steps.
 #' @author Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}.
+#' @name na.omit-methods
 #' @exportS3Method stats::na.omit
 #' @examples
 #' ## Loading the data
@@ -38,7 +39,7 @@
 #' head(ld(na.omit(puechcirc, rec = TRUE)))
 #'
 #' ## Only keep complete steps
-#' ld(na.omit(puechcirc, complete.steps = TRUE))
+#' na.omit(puechcirc, complete.steps = TRUE)
 na.omit.ltraj <- function(object, rec = FALSE, complete.steps = FALSE,
     ...)
 {

@@ -2,20 +2,17 @@ url: http://basille.github.io/mab/
 template:
   bootstrap: 5
 reference:
-- title: Movement and Habitat Analyses
-- subtitle: ltraj management
-  desc: |
-    Management of ltraj (adehabitatLT)
-  contents:
+- title: ltraj management
+  desc: Management of ltraj (adehabitatLT)
+- contents:
   - as.ltraj
   - dl
   - infolocs
   - ld
   - ltraj2spdf
-  - na.omit.ltraj
-- subtitle: home ranges
-  desc: |
-    Utilities for home range analyses (adehabitatHR)
-  contents:
+  - na.omit-methods
+- title: home ranges
+  desc: Utilities for home range analyses (adehabitatHR)
+- contents:
   - kerneloverlap
   - kernelUD
