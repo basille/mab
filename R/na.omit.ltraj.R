@@ -24,6 +24,7 @@
 #'     \email{mathieu@@basille.org}.
 #' @exportS3Method stats::na.omit
 #' @method na.omit ltraj
+#' @name na.omit.ltraj
 #' @examples
 #' ## Loading the data
 #' data(puechcirc)
