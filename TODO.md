@@ -1,3 +1,26 @@
+# hab to mab
+
+- ltraj
+  - nselect.ltraj.R
+  - plotltr.R
+  - plot.ltraj.R
+  - plotNAltraj.R
+  - print.ltraj.R
+  - rec.R
+  - setNA.R
+  - subset.ltraj.R
+  - trajdyn.R (see below)
+- ssf
+  - acf.test.R (see below)
+  - closest.R (see below)
+  - kfold.R (see below)
+  - lincircor.R
+  - makeCluster.R
+  - makeSeq.R
+  - modWeights.R
+  - QIC.R
+  - rdSteps.R (see below)
+
 # Dependencies
 
 - In R/, only use: 
@@ -6,55 +29,11 @@ requireNamespace("x", quietly = TRUE)
 
 and replace all calls to library/require with it.
 
-# Others
+# Functions
 
-* nselect.ltraj <- function(x, n, by = c("loc", "burst"),
-    comp = c(">=", ">", "<", "<="), na.rm = FALSE)
-{
-    ## Check that x is a ltraj
-    if (!inherits(x, "ltraj"))
-        stop("x should be an object of class ltraj.")
-    ## Check that n contains only positive integers
-    if (!all.equal(trunc(n), n) | any(n <= 0))
-        stop("n should be a positive integer.")
-    ## Match 'by' and 'comp' arguments
-    by <- match.arg(by)
-    comp <- match.arg(comp)
-    ## nselect by 'burst'
-    if (by == "burst") {
-        ## Frequency of each id
-        tx <- table(id(x))
-        ## Does each freq validate the comparison?
-        comp <- sapply(paste(tx, comp, n), function(t) eval(parse(text = t)))
-        ## If all FALSE, return NULL
-        if (all(comp == FALSE))
-            return()
-        ## Otherwise, extract only the TRUEs
-        tx <- names(tx)[comp]
-        x[id(x) %in% tx]
-    }
-    ## nselect by 'loc'
-    else if (by == "loc") {
-        ## Frequency of locs for each burst
-        nx <- sapply(x, nrow)
-        ## 'na.rm == TRUE' compares the number of non-NAs
-        if (na.rm == TRUE)
-            nx <- nx - sapply(x, function(i) sum(is.na(i[, 1])))
-        ## Does each freq validate the comparison?
-        comp <- sapply(paste(nx, comp, n), function(t) eval(parse(text = t)))
-        ## If all FALSE, return NULL
-        if (all(comp == FALSE))
-            return()
-        ## Otherwise, extract only the TRUEs
-        x[comp]
-    }
-}
+## acf.test 
 
-
-* check kselect overlap (Cyril Milleret 2016/02)
-
-
-* acf.test expect factors for id:
+- expect factors for id:
 
 acf.test <- function (residuals, id, type = c("correlation", "covariance",
     "partial"), ci = 0.95)
@@ -68,19 +47,14 @@ acf.test <- function (residuals, id, type = c("correlation", "covariance",
     return(list(acfk = acfk, threshold = threshold, lag = lag))
 }
 
+## circular density: 
 
+- http://freakonometrics.hypotheses.org/20403
+- see 'basr'?
 
-* rdSteps:
+## closest
 
-- Speed up function: bottleneck with rbind (use matrices, or data.table or dplyr)
-
-- Fix bug for bursts with no relative angles
-- Fix bug for steps with dist == 0
-
-See email for Elisabeth White (2016-07-28 14:50: "Re: Raster in Database question") and data+script in 'LizWhite'.
-
-
-* closest: see package 'nabor'
+see package 'nabor'
 
 To get distance from each voter to closest polling place, the syntax was:
 
@@ -88,90 +62,9 @@ library(nabor)
 knn.results = knn(data=coordinates(polling.places),
 query=coordinates(voters), k=1)
 
+## count.points (adehabitatMA)
 
-
-
-* interloc-functions.R
-
-
-
-
-* in trajdyn + plot.ltraj, replace 'id' by 'adehabitatLT::id' to avoid confusion with (e.g.) plyr::id
-* in trajdyn, if plist/llist, cbind ppar/lpar with x
-
-
-
-* kfoldRSF
-
-  -- bug if step id is repeated (for instance per animal) (see Justine Smith, 2019-11-07)
-
-  -- RSF : Integrate kfold Nico
-  -- Fails if NAs in the case, or if NAs in all random (see Michel Kohl, 2014-11-20)
-
-
-
-
-
-* scatter.enfa
-
-
-
-
-
-* in trajdyn, if plist/llist, cbind ppar/lpar with x
-
-
-
-
-
-* circular density: http://freakonometrics.hypotheses.org/20403
-(see 'basr'?)
-
-
-
-
-* print.ltraj with time zones
-
-print.ltraj <- function(x, ...) {
-    if (!inherits(x, "ltraj"))
-        stop("x should be of class \"ltraj\"")
-    pr <- summary(x)
-    cat("\n*********** List of class ltraj ***********\n\n")
-    if (attr(x, "typeII")) {
-        cat("Type of the traject: Type II (time recorded)\n")
-        ## Beginning of modification
-        tzone <- attr(x[[1]]$date, "tzone")
-        if (is.null(tzone) | identical(tzone, ""))
-            cat("Time zone unspecified; dates printed in user time zone\n")
-        else
-            cat(paste0("Time zone: ", tzone, "\n"))
-        ## End of modification
-        if (attr(x, "regular")) {
-            cat(paste("Regular traject. Time lag between two locs:",
-                mean(x[[1]]$dt, na.rm = TRUE), "seconds\n"))
-        }
-        else {
-            cat(paste("Irregular traject. Variable time lag between two locs\n"))
-        }
-    }
-    if (!attr(x, "typeII")) {
-        cat("Type of the traject: Type I (time not recorded)\n")
-    }
-    cat("\nCharacteristics of the bursts:\n")
-    print(pr)
-    cat("\n")
-    if (!is.null(infolocs(x))) {
-        cat("\n infolocs provided. The following variables are available:\n")
-        print(names(infolocs(x)[[1]]))
-    }
-}
-
-
-
-
-
-
-* count.points: bug with SPDF and only one column
+- bug with SPDF and only one column
 (see Cyril Milleret 2015-08-30 Re: aide erreur fonction Kselect)
 
 count.points <- function (xy, w)
@@ -234,43 +127,37 @@ CRS(proj4string(xy))), w)
     }
 }
 
+## interloc-functions.R
 
+Where is it?
 
-* subsample(): Bug with single-column data frames
-https://github.com/ClementCalenge/adehabitatLT/issues/2
+## kfoldRSF
 
-subsample.fixed <- function (ltraj, dt, nlo = 1, units = c("sec", "min", "hour", 
-                                              "day"), ...) 
-{
-  if (!inherits(ltraj, "ltraj")) 
-    stop("ltraj should be of class \"ltraj\"")
-  if ((!is.regular(ltraj)) & (attr(ltraj, "typeII"))) 
-    stop("ltraj should be of type I or type II regular")
-  p4s <- adehabitatLT:::.checkp4(ltraj)
-  if (length(nlo) == 1) 
-    nlo <- rep(nlo, length(ltraj))
-  units <- match.arg(units)
-  dt <- adehabitatLT:::.convtime(dt, units)
-  dtb <- ltraj[[1]]$dt[1]
-  if (dt%%dtb != 0) 
-    stop("dt is not a multiple of the previous time lag")
-  la <- dt/dtb
-  res <- lapply(1:length(ltraj), function(i) {
-    x <- ltraj[[i]]
-    infol <- attr(x, "infolocs")
-    vec <- rep(1:la, length = nrow(x))
-    x <- x[vec == nlo[i], ]
-    if (!is.null(infol)) {
-      ## Here:
-      infol <- infol[vec == nlo[i], , drop = FALSE]
-      attr(x, "infolocs") <- infol
-    }
-    return(x)
-  })
-  class(res) <- c("ltraj", "list")
-  attr(res, "typeII") <- attr(ltraj, "typeII")
-  attr(res, "regular") <- is.regular(res)
-  attr(res, "proj4string") <- p4s
-  res <- rec(res, ...)
-  return(res)
-}
+- bug if step id is repeated (for instance per animal) (see Justine Smith, 2019-11-07)
+- RSF : Integrate kfold Nico
+- Fails if NAs in the case, or if NAs in all random (see Michel Kohl, 2014-11-20)
+
+## kselect (adehabitatHS)
+
+- check kselect overlap (Cyril Milleret 2016/02)
+
+## rdSteps
+
+- Speed up function: bottleneck with rbind (use matrices, or data.table or
+  dplyr)
+- Fix bug for bursts with no relative angles
+- Fix bug for steps with dist == 0
+- See email for Elisabeth White (2016-07-28 14:50: "Re: Raster in Database
+  question") and data+script in 'LizWhite'.
+
+## scatter.enfa
+
+Where is it?
+
+## trajdyn
+
+- in trajdyn + plot.ltraj, replace 'id' by 'adehabitatLT::id' to avoid confusion
+  with (e.g.) plyr::id
+- in trajdyn, if plist/llist, cbind ppar/lpar with x
+- if plist/llist, cbind ppar/lpar with x
+

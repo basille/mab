@@ -5,12 +5,17 @@ reference:
 - title: Movement and Habitat Analyses
 - subtitle: ltraj management
   desc: |
-    Functions to handle ltraj from adehabitatLT
+    Management of ltraj (adehabitatLT)
   contents:
   - as.ltraj
   - dl
   - infolocs
-  - kerneloverlap
-  - kernelUD
   - ld
   - ltraj2spdf
+  - na.omit.ltraj
+- subtitle: home ranges
+  desc: |
+    Utilities for home range analyses (adehabitatHR)
+  contents:
+  - kerneloverlap
+  - kernelUD
