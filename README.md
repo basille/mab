@@ -1,10 +1,11 @@
-# mab
 
-The package `mab` is a collection of functions related to movement and habitat
-selection analyses, notably a complete workflow for Step Selection Functions
-(SSFs). It also includes a few patches for functions from the adehabitat package
-family (notably [adehabitatLT](https://cran.r-project.org/package=adehabitatLT)
-and [adehabitatHR](https://cran.r-project.org/package=adehabitatHR)).
+# mab <a href="http://basille.github.io/mab/"><img src="man/figures/logo.svg" align="right" height="139" alt="mab website" /></a>
+
+The package `mab` is a collection of functions related to movement and
+habitat selection analyses. It also includes a few patches for functions
+from the adehabitat package family (notably
+[adehabitatLT](https://cran.r-project.org/package=adehabitatLT) and
+[adehabitatHR](https://cran.r-project.org/package=adehabitatHR)).
 
 ## Installation
 
