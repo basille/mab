@@ -22,13 +22,12 @@
 #' @return An \code{ltraj} object, without missing locations or steps.
 #' @author Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}.
-#' @name na.omit-methods
 #' @exportS3Method stats::na.omit
+#' @method na.omit ltraj
 #' @examples
 #' ## Loading the data
 #' data(puechcirc)
 #' puechcirc
-#' plot(puechcirc)
 #'
 #' ## Removes NAs (and comparison with original function)
 #' na.omit(puechcirc)

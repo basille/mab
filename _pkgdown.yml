@@ -10,7 +10,7 @@ reference:
   - infolocs
   - ld
   - ltraj2spdf
-  - na.omit-methods
+  - na.omit.ltraj
 - title: home ranges
   desc: Utilities for home range analyses (adehabitatHR)
 - contents:
