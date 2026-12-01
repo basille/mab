@@ -56,6 +56,12 @@ Management of ltraj (adehabitatLT)
 - [`na.omit(`*`<ltraj>`*`)`](http://basille.github.io/mab/reference/na.omit.ltraj.md)
   : Removes the missing values in a trajectory
 
+- [`plot(`*`<ltraj>`*`)`](http://basille.github.io/mab/reference/plot.ltraj.md)
+  : Graphical Display of an Object of Class "ltraj"
+
+- [`rec()`](http://basille.github.io/mab/reference/rec.md) :
+  Recalculates the descriptive parameters of a ltraj
+
 ## home ranges
 
 Utilities for home range analyses (adehabitatHR)
