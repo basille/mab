@@ -11,6 +11,8 @@ reference:
   - ld
   - ltraj2spdf
   - na.omit.ltraj
+  - plot.ltraj
+  - rec
 - title: home ranges
   desc: Utilities for home range analyses (adehabitatHR)
 - contents:
