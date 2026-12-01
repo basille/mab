@@ -71,8 +71,7 @@
 #' @method plot ltraj
 #' @name plot.ltraj
 #' @examples
-#' data(puechcirc)
-#' adehabitatLT::plot.ltraj(puechcirc)
+#' data(puechcirc, package = "adehabitatLT")
 #'
 #' ## Point and line parameters
 #' plot(puechcirc, ppar = list(pch = 2, cex = .5), lpar = list(lty = 2,
@@ -83,7 +82,6 @@
 #'     CH930827 = "green", JE930827 = "red")))
 #'
 #' ## Parameter 'by', 'mfrow' and 'id'
-#' plot(puechcirc, by = "id")
 #' plot(puechcirc, by = "id", mfrow = c(1, 2))
 #' plot(puechcirc, id = "JE93")
 #' plot(puechcirc, by = "none", ppar = list(col = c(CH930824 = "blue",
@@ -109,6 +107,10 @@
 #'     "col", simplify = TRUE)), na.rm = FALSE)
 #'
 #' ## By individual
+#' ## Original function call
+#' adehabitatLT::plot.ltraj(puechcirc)
+#' ## Corresponds to
+#' plot(puechcirc, by = "id", box = TRUE, center = TRUE)
 #' plot(puechcirc, by = "id",
 #'     ppar = list(pch = 19, col = infolocs(puechcirc, "col", by = "id",
 #'         simplify = TRUE)),

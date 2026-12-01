@@ -11,6 +11,7 @@ export(kerneloverlap)
 export(ld)
 export(ltraj2sldf)
 export(ltraj2spdf)
+export(plotNAltraj)
 export(rec)
 import(adehabitatHR)
 import(adehabitatLT)
@@ -24,6 +25,7 @@ importFrom(grDevices,
 )
 importFrom(graphics,
   image,
+  lines,
   par,
   points,
   segments,
