@@ -1,11 +1,10 @@
 # hab to mab
 
 - ltraj
-  - nselect.ltraj.R
+  - nselect.ltraj.R → nsubset.ltraj
   - plotltr.R
-  - plotNAltraj.R
   - setNA.R
-  - subset.ltraj.R
+  - subset.ltraj.R ()
   - trajdyn.R (see below)
 - ssf
   - acf.test.R (see below)
