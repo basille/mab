@@ -1,6 +1,6 @@
 # Package index
 
-## Management of ltraj
+## Working with ltraj
 
 Modifications of functions from adehabitatLT
 
@@ -26,13 +26,16 @@ Modifications of functions from adehabitatLT
 - [`plot(`*`<ltraj>`*`)`](http://basille.github.io/mab/reference/plot.ltraj.md)
   : Graphical Display of an Object of Class "ltraj"
 
+- [`plotltr()`](http://basille.github.io/mab/reference/plotltr.md) :
+  Changes in Traject Parameters Over Time
+
 - [`plotNAltraj()`](http://basille.github.io/mab/reference/plotNAltraj.md)
   : Highlighting the Patterns in Missing Values in Trajects
 
 - [`rec()`](http://basille.github.io/mab/reference/rec.md) :
   Recalculates the descriptive parameters of a ltraj
 
-## Utilities for home range analyses
+## Computing home ranges
 
 Modifications of functions from adehabitatHR
 
