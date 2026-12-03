@@ -2,7 +2,7 @@ url: http://basille.github.io/mab/
 template:
   bootstrap: 5
 reference:
-- title: Management of ltraj
+- title: Working with ltraj
   desc: Modifications of functions from adehabitatLT
 - contents:
   - as.ltraj
@@ -12,9 +12,10 @@ reference:
   - ltraj2spdf
   - na.omit.ltraj
   - plot.ltraj
+  - plotltr
   - plotNAltraj
   - rec
-- title: Utilities for home range analyses
+- title: Computing home ranges
   desc: Modifications of functions from adehabitatHR
 - contents:
   - kerneloverlap
