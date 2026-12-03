@@ -22,6 +22,7 @@
 #'     key is generated.
 #' @param proj4string An object of class CRS storing the projection information
 #'     of the relocations.
+#' @returns An object of class \code{ltraj}.
 #' @seealso See \code{\link[adehabitatLT]{ld}} for further details on the
 #'     function and all available arguments.
 #' @author Clement Calenge, modified by Mathieu Basille

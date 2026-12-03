@@ -15,6 +15,7 @@ reference:
   - plotltr
   - plotNAltraj
   - rec
+  - setNA
 - title: Computing home ranges
   desc: Modifications of functions from adehabitatHR
 - contents:

@@ -18,7 +18,7 @@
 #'     \code{meth="HR"}.
 #' @param ... Additional arguments to be passed to the function \code{kernelUD}
 #'     for the kernel estimation of the utilization distribution.
-#' @return An array of class \code{kerneloverlap} with as many matrices as
+#' @returns An array of class \code{kerneloverlap} with as many matrices as
 #'     chosen methods (if only one method is chosen, a matrix of class
 #'     \code{kerneloverlap}); each matrix gives the value of indices of overlap
 #'     for all pairs of animals.

@@ -43,6 +43,9 @@ key is generated.}
 \item{proj4string}{An object of class CRS storing the projection information
 of the relocations.}
 }
+\value{
+An object of class \code{ltraj}.
+}
 \description{
 Faster version of \code{\link[adehabitatLT]{as.ltraj}}, which can
 be up to 5-10 times faster.

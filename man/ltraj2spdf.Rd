@@ -19,6 +19,11 @@ ltraj2sldf(ltr, by = c("burst", "id", "step"), strict = TRUE)
 \code{Lines} corresponds to one animal; if \code{burst} (default), it
 corresponds to one burst; if \code{step}, it corresponds to one step.}
 }
+\value{
+\code{ltraj2spdf} returns an object of class
+\code{SpatialPointsDataFrame}. \cr \code{ltraj2sldf} returns an object of
+class \code{SpatialLinesDataFrame}.
+}
 \description{
 Modified versions of \code{\link[adehabitatLT]{ltraj2spdf}} and
 \code{\link[adehabitatLT]{ltraj2sldf}}, which allows to aggregate by burst

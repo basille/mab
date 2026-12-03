@@ -13,6 +13,9 @@
 #'     corresponds to one burst; if \code{step}, it corresponds to one step.
 #' @param strict Logical (\code{TRUE} by default). See \code{\link{ld}}. For
 #'     \code{ltraj2sldf}, only applies to \code{by = "step"}.
+#' @returns \code{ltraj2spdf} returns an object of class
+#'     \code{SpatialPointsDataFrame}. \cr \code{ltraj2sldf} returns an object of
+#'     class \code{SpatialLinesDataFrame}.
 #' @seealso See \code{\link[adehabitatLT]{ltraj2spdf}} for further details on
 #'     the function and all available arguments.
 #' @author Clement Calenge, modified by Mathieu Basille

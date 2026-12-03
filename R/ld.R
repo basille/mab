@@ -14,6 +14,8 @@
 #' @param strict Logical. Whether to use the regular
 #'     \code{\link[adehabitatLT]{ld}} or \code{\link[adehabitatLT]{dl}}
 #'     functions, which enforce more verifications.
+#' @returns \code{ld} returns an object of class \code{data.frame}.\cr \code{dl}
+#'     returns an object of class \code{ltraj}.
 #' @seealso See \code{\link[adehabitatLT]{ld}} for further details on the
 #'     function and all available arguments.
 #' @author Clement Calenge, modified by Mathieu Basille

@@ -5,6 +5,7 @@ NULL
 
 ## Import specific non-exported functions from adehabitatLT:
 .checkp4 <- utils::getFromNamespace(".checkp4", "adehabitatLT")
+.convtime <- utils::getFromNamespace(".convtime", "adehabitatLT")
 .ltraj2traj <- utils::getFromNamespace(".ltraj2traj", "adehabitatLT")
 .traj2df <- utils::getFromNamespace(".traj2df", "adehabitatLT")
 

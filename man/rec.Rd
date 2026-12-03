@@ -12,6 +12,9 @@ rec(x, slsp = c("remove", "missing"))
 \item{slsp}{A character string used for the computation of the turning
 angles.}
 }
+\value{
+An object of class \code{ltraj}.
+}
 \description{
 Modified version of \code{\link[adehabitatLT]{rec}} that keeps the original
 \code{row.names}. Also throws an error if the \code{row.names} are different

@@ -19,6 +19,10 @@ functions, which enforce more verifications.}
 \item{x}{An object of class \code{data.frame}, containing at least columns
 named \code{x, y, date}.}
 }
+\value{
+\code{ld} returns an object of class \code{data.frame}.\cr \code{dl}
+returns an object of class \code{ltraj}.
+}
 \description{
 Faster versions of \code{\link[adehabitatLT]{ld}} and
 \code{\link[adehabitatLT]{dl}}.

@@ -19,6 +19,9 @@ return only one element for all bursts/id together.}
 function return 1-column data frames (\code{FALSE}, default) or vector
 (\code{TRUE}).}
 }
+\value{
+The data frame containing the information on the relocations.
+}
 \description{
 Modified version of \code{\link[adehabitatLT]{infolocs}} that: 1) allows to
 return a single data frame by burst or id (parameter \code{"by"}); 2) can

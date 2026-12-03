@@ -15,6 +15,7 @@
 #' @param simplify Logical. If a single variable is requested, should the
 #'     function return 1-column data frames (\code{FALSE}, default) or vector
 #'     (\code{TRUE}).
+#' @returns The data frame containing the information on the relocations.
 #' @seealso See \code{\link[adehabitatLT]{infolocs}} for further details on the
 #'     function and all available arguments.
 #' @author Clement Calenge, modified by Mathieu Basille

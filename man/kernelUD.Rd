@@ -58,6 +58,15 @@ animals.  There are constraints on the shape of the barrier that depend
 on the smoothing parameter \code{h} (see details in
 \code{\link[adehabitatHR]{kernelUD}}).}
 }
+\value{
+The function \code{kernelUD} returns either: (i) an object belonging
+to the S4 class \code{estUD} (see \code{?estUD-class}) when the object
+\code{xy} passed as argument contains the relocations of only one animal
+(i.e., belong to the class \code{SpatialPoints}), or (ii) a list of
+elements of class \code{estUD} when the object \code{xy} passed as
+argument contains the relocations of several animals (i.e., belong to the
+class \code{SpatialPointsDataFrame}).
+}
 \description{
 Modified version of \code{\link[adehabitatHR]{kernelUD}}, which fixes the bug
 when using \code{same4all = TRUE} together with a single \code{SpatialPixels}
