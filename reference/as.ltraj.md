@@ -61,6 +61,10 @@ as.ltraj(
   An object of class CRS storing the projection information of the
   relocations.
 
+## Value
+
+An object of class `ltraj`.
+
 ## See also
 
 See [`ld`](https://rdrr.io/pkg/adehabitatLT/man/ld.html) for further

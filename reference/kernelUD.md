@@ -79,6 +79,15 @@ kernelUD(
   (see details in
   [`kernelUD`](https://rdrr.io/pkg/adehabitatHR/man/kernelUD.html)).
 
+## Value
+
+The function `kernelUD` returns either: (i) an object belonging to the
+S4 class `estUD` (see `?estUD-class`) when the object `xy` passed as
+argument contains the relocations of only one animal (i.e., belong to
+the class `SpatialPoints`), or (ii) a list of elements of class `estUD`
+when the object `xy` passed as argument contains the relocations of
+several animals (i.e., belong to the class `SpatialPointsDataFrame`).
+
 ## See also
 
 See [`kernelUD`](https://rdrr.io/pkg/adehabitatHR/man/kernelUD.html) for

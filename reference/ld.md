@@ -29,6 +29,11 @@ dl(x, strict = TRUE)
   An object of class `data.frame`, containing at least columns named
   `x, y, date`.
 
+## Value
+
+`ld` returns an object of class `data.frame`.  
+`dl` returns an object of class `ltraj`.
+
 ## Details
 
 In [`ld`](https://rdrr.io/pkg/adehabitatLT/man/ld.html),

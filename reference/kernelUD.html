@@ -119,6 +119,16 @@ on the smoothing parameter <code>h</code> (see details in
 
 </dl></div>
     <div class="section level2">
+    <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
+    <p>The function <code>kernelUD</code> returns either: (i) an object belonging
+to the S4 class <code>estUD</code> (see <code>?estUD-class</code>) when the object
+<code>xy</code> passed as argument contains the relocations of only one animal
+(i.e., belong to the class <code>SpatialPoints</code>), or (ii) a list of
+elements of class <code>estUD</code> when the object <code>xy</code> passed as
+argument contains the relocations of several animals (i.e., belong to the
+class <code>SpatialPointsDataFrame</code>).</p>
+    </div>
+    <div class="section level2">
     <h2 id="see-also">See also<a class="anchor" aria-label="anchor" href="#see-also"></a></h2>
     <div class="dont-index"><p>See <code><a href="https://rdrr.io/pkg/adehabitatHR/man/kernelUD.html" class="external-link">kernelUD</a></code> for further details on the
 function.</p></div>

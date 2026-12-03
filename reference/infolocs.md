@@ -36,6 +36,10 @@ infolocs(ltraj, which, by = c("burst", "id", "none"), simplify = FALSE)
   Logical. If a single variable is requested, should the function return
   1-column data frames (`FALSE`, default) or vector (`TRUE`).
 
+## Value
+
+The data frame containing the information on the relocations.
+
 ## See also
 
 See [`infolocs`](https://rdrr.io/pkg/adehabitatLT/man/burst.html) for

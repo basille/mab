@@ -35,6 +35,10 @@ Modifications of functions from adehabitatLT
 - [`rec()`](http://basille.github.io/mab/reference/rec.md) :
   Recalculates the descriptive parameters of a ltraj
 
+- [`setNA()`](http://basille.github.io/mab/reference/setNA.md) :
+
+  Place Missing Values in Objects of Class `ltraj`
+
 ## Computing home ranges
 
 Modifications of functions from adehabitatHR

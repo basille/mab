@@ -32,6 +32,11 @@ ltraj2sldf(ltr, by = c("burst", "id", "step"), strict = TRUE)
   corresponds to one animal; if `burst` (default), it corresponds to one
   burst; if `step`, it corresponds to one step.
 
+## Value
+
+`ltraj2spdf` returns an object of class `SpatialPointsDataFrame`.  
+`ltraj2sldf` returns an object of class `SpatialLinesDataFrame`.
+
 ## Note
 
 The conversion to SLDF using `by = "step"` is significantly longer, of a

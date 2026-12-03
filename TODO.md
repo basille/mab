@@ -1,10 +1,10 @@
 # hab to mab
 
 - ltraj
-  - nselect.ltraj.R → nsubset.ltraj
-  - setNA.R
-  - subset.ltraj.R
   - trajdyn.R (see below)
+- new ltraj
+  - nselect.ltraj.R → nsubset.ltraj
+  - subset.ltraj.R
 - ssf
   - acf.test.R (see below)
   - closest.R (see below)
