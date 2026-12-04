@@ -76,7 +76,7 @@
 #'     \code{plot.ltraj}.
 #' @return If a \code{nvar} is provided, return the original ltraj with updated
 #'     values in \code{infolocs(nvar)}.
-#' @author Clement Calenge, modified by Mathieu Basille
+#' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}.
 #' @export
 #' @importFrom ade4 scatterutil.sub

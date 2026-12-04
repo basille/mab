@@ -52,6 +52,6 @@ head(ld(na.omit(puechcirc, rec = TRUE)))
 na.omit(puechcirc, complete.steps = TRUE)
 }
 \author{
-Clement Calenge, modified by Mathieu Basille
+Initial function by Clement Calenge, modified by Mathieu Basille
 \email{mathieu@basille.org}.
 }

@@ -156,6 +156,6 @@ trajdyn(puechcirc, by = 1, only = 20, ppar = list(pch = 19,
 }
 }
 \author{
-Clement Calenge, modified by Mathieu Basille
+Initial function by Clement Calenge, modified by Mathieu Basille
 \email{mathieu@basille.org}.
 }

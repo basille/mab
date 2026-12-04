@@ -18,7 +18,7 @@
 #'     class \code{SpatialLinesDataFrame}.
 #' @seealso See \code{\link[adehabitatLT]{ltraj2spdf}} for further details on
 #'     the function and all available arguments.
-#' @author Clement Calenge, modified by Mathieu Basille
+#' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export
 #' @importFrom sp SpatialPointsDataFrame

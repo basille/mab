@@ -20,7 +20,7 @@
 #'     (i.e. relative angle to the previous step).
 #' @param ... Further arguments not used.
 #' @returns An \code{ltraj} object, without missing locations or steps.
-#' @author Clement Calenge, modified by Mathieu Basille
+#' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}.
 #' @exportS3Method stats::na.omit
 #' @method na.omit ltraj

@@ -17,7 +17,7 @@
 #' @returns An object of class \code{ltraj}.
 #' @seealso See \code{\link[adehabitatLT]{setNA}} for further details on the
 #'     function.
-#' @author Clement Calenge, modified by Mathieu Basille
+#' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export
 #' @examples

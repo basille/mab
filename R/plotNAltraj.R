@@ -22,7 +22,7 @@
 #'     \code{plot}.
 #' @seealso See \code{\link[adehabitatLT]{plotNAltraj}} for further details on
 #'     the function and all available arguments.
-#' @author Clement Calenge, modified by Mathieu Basille
+#' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}.
 #' @export
 #' @importFrom graphics lines

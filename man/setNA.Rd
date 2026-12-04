@@ -67,6 +67,6 @@ See \code{\link[adehabitatLT]{setNA}} for further details on the
 function.
 }
 \author{
-Clement Calenge, modified by Mathieu Basille
+Initial function by Clement Calenge, modified by Mathieu Basille
 \email{mathieu@basille.org}
 }

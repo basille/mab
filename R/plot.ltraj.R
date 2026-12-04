@@ -61,7 +61,7 @@
 #' @param ... Arguments to be passed to the generic function \code{plot}.
 #' @seealso See \code{\link[adehabitatLT]{plot.ltraj}} for further details on
 #'     the function and all available arguments.
-#' @author Clement Calenge, modified by Mathieu Basille
+#' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export
 #' @importFrom graphics image par points segments title

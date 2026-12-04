@@ -24,7 +24,7 @@
 #'     for all pairs of animals.
 #' @seealso See \code{\link[adehabitatHR]{kerneloverlap}} for further details on
 #'     the function.
-#' @author Clement Calenge, modified by Mathieu Basille
+#' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export
 #' @importFrom methods slot
