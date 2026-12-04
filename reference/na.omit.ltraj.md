@@ -54,7 +54,7 @@ Clement Calenge, modified by Mathieu Basille <mathieu@basille.org>.
 
 ``` r
 ## Loading the data
-data(puechcirc)
+data(puechcirc, package = "adehabitatLT")
 puechcirc
 #> 
 #> *********** List of class ltraj ***********

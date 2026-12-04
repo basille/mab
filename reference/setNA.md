@@ -63,7 +63,7 @@ Clement Calenge, modified by Mathieu Basille <mathieu@basille.org>
 ## Examples
 
 ``` r
-data(porpoise)
+data(porpoise, package = "adehabitatLT")
 foc <- porpoise[1]
 
 ## The list foc does not contain any missing value:

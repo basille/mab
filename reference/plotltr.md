@@ -86,7 +86,7 @@ Clement Calenge, modified by Mathieu Basille <mathieu@basille.org>
 ## Examples
 
 ``` r
-data(puechcirc)
+data(puechcirc, package = "adehabitatLT")
 
 adehabitatLT::plotltr(puechcirc, "cos(rel.angle)")
 

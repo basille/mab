@@ -228,7 +228,7 @@ plot(puechcirc, by = "id",
 
 
 ## Using a SpatialPixelsDataFrame
-data(puechabonsp)
+data(puechabonsp, package = "adehabitatMA")
 plot(puechcirc, spixdf = puechabonsp$map[,1])
 
 plot(puechcirc, spixdf = puechabonsp$map[,1],

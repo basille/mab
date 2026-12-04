@@ -112,10 +112,3 @@ Where is it?
 ## scatter.enfa
 
 Where is it?
-
-## trajdyn
-
-- in trajdyn + plot.ltraj, replace ‘id’ by ‘adehabitatLT::id’ to avoid
-  confusion with (e.g.) plyr::id
-- in trajdyn, if plist/llist, cbind ppar/lpar with x
-- if plist/llist, cbind ppar/lpar with x

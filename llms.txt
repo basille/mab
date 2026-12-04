@@ -72,6 +72,10 @@ Modifications of functions from adehabitatLT
 
   Place Missing Values in Objects of Class `ltraj`
 
+- [`trajdyn()`](http://basille.github.io/mab/reference/trajdyn.md) :
+
+  Interactive Display of Objects of Class `ltraj`
+
 ## Computing home ranges
 
 Modifications of functions from adehabitatHR
