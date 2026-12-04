@@ -23,7 +23,7 @@
 #'     \code{kerneloverlap}); each matrix gives the value of indices of overlap
 #'     for all pairs of animals.
 #' @seealso See \code{\link[adehabitatHR]{kerneloverlap}} for further details on
-#'     the function.
+#'     initial function.
 #' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export

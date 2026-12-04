@@ -46,7 +46,7 @@
 #'     argument contains the relocations of several animals (i.e., belong to the
 #'     class \code{SpatialPointsDataFrame}).
 #' @seealso See \code{\link[adehabitatHR]{kernelUD}} for further details on the
-#'     function.
+#'     initial function.
 #' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export

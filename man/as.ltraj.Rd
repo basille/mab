@@ -63,7 +63,7 @@ all.equal(ltr1, ltr2)
 }
 \seealso{
 See \code{\link[adehabitatLT]{ld}} for further details on the
-function and all available arguments.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

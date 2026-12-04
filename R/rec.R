@@ -9,7 +9,7 @@
 #'     angles.
 #' @returns An object of class \code{ltraj}.
 #' @seealso See \code{\link[adehabitatLT]{rec}} for further details on the
-#'     function and all available arguments.
+#'     initial function.
 #' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export

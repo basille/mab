@@ -39,6 +39,9 @@ i.e. an empty list.}
 \item{...}{Further arguments to be passed to the generic function
 \code{plot}.}
 }
+\value{
+No return value, function called for graphical output.
+}
 \description{
 Modification of \code{\link[adehabitatLT]{plotNAltraj}} with five new
 arguments to allow for a better control by the user.
@@ -51,7 +54,7 @@ plotNAltraj(puechcirc, by = "id", addlines = FALSE, mfrow = c(1,
 }
 \seealso{
 See \code{\link[adehabitatLT]{plotNAltraj}} for further details on
-the function and all available arguments.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

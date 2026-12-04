@@ -64,7 +64,7 @@ plotNAltraj(foc2, addlines = FALSE, ppar = list(pch = 15))
 }
 \seealso{
 See \code{\link[adehabitatLT]{setNA}} for further details on the
-function.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

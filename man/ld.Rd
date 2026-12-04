@@ -59,7 +59,7 @@ all.equal(dl(df2), dl(df2, strict = FALSE))
 }
 \seealso{
 See \code{\link[adehabitatLT]{ld}} for further details on the
-function and all available arguments.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

@@ -30,8 +30,9 @@
 #'     = 21, col = "black", bg = "white")}.
 #' @param ... Additional parameters to be passed to the generic function
 #'     \code{plot}.
+#' @returns No return value, function called for graphical output.
 #' @seealso See \code{\link[adehabitatLT]{plotltr}} for further details on the
-#'     function and all available arguments.
+#'     initial function.
 #' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export

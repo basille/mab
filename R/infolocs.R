@@ -17,7 +17,7 @@
 #'     (\code{TRUE}).
 #' @returns The data frame containing the information on the relocations.
 #' @seealso See \code{\link[adehabitatLT]{infolocs}} for further details on the
-#'     function and all available arguments.
+#'     initial function.
 #' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export

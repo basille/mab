@@ -65,7 +65,7 @@ summary(kerneloverlap(puechabonsp$relocs[,1], grid = 200, percent = 50))
 }
 \seealso{
 See \code{\link[adehabitatHR]{kerneloverlap}} for further details on
-the function.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

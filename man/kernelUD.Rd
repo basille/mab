@@ -86,7 +86,7 @@ summary(kerneloverlap(ker1, conditional = TRUE))
 }
 \seealso{
 See \code{\link[adehabitatHR]{kernelUD}} for further details on the
-function.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

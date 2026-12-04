@@ -20,8 +20,9 @@
 #'     i.e. an empty list.
 #' @param ... Further arguments to be passed to the generic function
 #'     \code{plot}.
+#' @returns No return value, function called for graphical output.
 #' @seealso See \code{\link[adehabitatLT]{plotNAltraj}} for further details on
-#'     the function and all available arguments.
+#'     initial function.
 #' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}.
 #' @export

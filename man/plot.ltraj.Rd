@@ -96,6 +96,9 @@ SpatialPoints display, using any argument available to
 
 \item{...}{Arguments to be passed to the generic function \code{plot}.}
 }
+\value{
+No return value, function called for graphical output.
+}
 \description{
 New arguments to allow a better control by the user, plus a computation of
 xlim/ylim that ensures that the bounding box of the maps are the same for
@@ -177,7 +180,7 @@ plot(puechcirc, spotdf = puechabonsp$relocs)
 }
 \seealso{
 See \code{\link[adehabitatLT]{plot.ltraj}} for further details on
-the function and all available arguments.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

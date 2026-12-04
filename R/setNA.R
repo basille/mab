@@ -16,7 +16,7 @@
 #' @param ... Additional arguments to be passed to the function \code{rec}.
 #' @returns An object of class \code{ltraj}.
 #' @seealso See \code{\link[adehabitatLT]{setNA}} for further details on the
-#'     function.
+#'     initial function.
 #' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export

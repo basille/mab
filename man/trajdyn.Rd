@@ -63,7 +63,8 @@ uses tk (requiring the \code{tkrplot} package).}
 }
 \value{
 If a \code{nvar} is provided, return the original ltraj with updated
-values in \code{infolocs(nvar)}.
+values in \code{infolocs(nvar)}. Otherwise, no return value, function
+called for graphical output.
 }
 \description{
 Modified version of \code{\link[adehabitatLT]{trajdyn}}, which allows to 1)
@@ -154,6 +155,10 @@ trajdyn(puechcirc, by = 1, only = 20, ppar = list(pch = 19,
 ## Use of `nvar` to dynamically fill in new data:
 (newtraj <- trajdyn(puechcirc, nvar = "Var"))
 }
+}
+\seealso{
+See \code{\link[adehabitatLT]{trajdyn}} for further details on
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

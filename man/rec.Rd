@@ -30,7 +30,7 @@ head(bla[[2]])
 }
 \seealso{
 See \code{\link[adehabitatLT]{rec}} for further details on the
-function and all available arguments.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

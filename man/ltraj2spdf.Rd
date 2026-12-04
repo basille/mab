@@ -60,7 +60,7 @@ summary(mab::ltraj2sldf(puechcirc, strict = FALSE, by = "step"))
 }
 \seealso{
 See \code{\link[adehabitatLT]{ltraj2spdf}} for further details on
-the function and all available arguments.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

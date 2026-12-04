@@ -59,8 +59,9 @@
 #'     SpatialPoints display, using any argument available to
 #'     \code{plot}. Default is \code{list(pch = 3, col = "darkgreen")}.
 #' @param ... Arguments to be passed to the generic function \code{plot}.
+#' @returns No return value, function called for graphical output.
 #' @seealso See \code{\link[adehabitatLT]{plot.ltraj}} for further details on
-#'     the function and all available arguments.
+#'     initial function.
 #' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}
 #' @export

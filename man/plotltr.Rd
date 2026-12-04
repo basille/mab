@@ -49,6 +49,9 @@ using any argument available to \code{points}. Default is \code{list(pch
 \item{...}{Additional parameters to be passed to the generic function
 \code{plot}.}
 }
+\value{
+No return value, function called for graphical output.
+}
 \description{
 Modification of \code{\link[adehabitatLT]{plotltr}} with four new arguments
 to allow a better control by the user (note that arguments \code{pch} and
@@ -78,7 +81,7 @@ plotltr(puechcirc, "dx", ppar = list(col = rep(1:8, each = 6)),
 }
 \seealso{
 See \code{\link[adehabitatLT]{plotltr}} for further details on the
-function and all available arguments.
+initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille

@@ -19,7 +19,9 @@
 #'     i.e. steps characterized by start and end points, and turning angle
 #'     (i.e. relative angle to the previous step).
 #' @param ... Further arguments not used.
-#' @returns An \code{ltraj} object, without missing locations or steps.
+#' @returns An object of class \code{ltraj}, without missing locations or steps.
+#' @seealso See \code{\link[adehabitatLT]{na.omit.ltraj}} for further details on
+#'     the initial function.
 #' @author Initial function by Clement Calenge, modified by Mathieu Basille
 #'     \email{mathieu@@basille.org}.
 #' @exportS3Method stats::na.omit

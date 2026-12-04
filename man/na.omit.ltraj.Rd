@@ -20,7 +20,7 @@ i.e. steps characterized by start and end points, and turning angle
 \item{...}{Further arguments not used.}
 }
 \value{
-An \code{ltraj} object, without missing locations or steps.
+An object of class \code{ltraj}, without missing locations or steps.
 }
 \description{
 Modified version of \code{\link[adehabitatLT]{na.omit.ltraj}} that can be
@@ -50,6 +50,10 @@ head(ld(na.omit(puechcirc, rec = TRUE)))
 
 ## Only keep complete steps
 na.omit(puechcirc, complete.steps = TRUE)
+}
+\seealso{
+See \code{\link[adehabitatLT]{na.omit.ltraj}} for further details on
+the initial function.
 }
 \author{
 Initial function by Clement Calenge, modified by Mathieu Basille
