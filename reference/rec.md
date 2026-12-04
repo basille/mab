@@ -28,7 +28,7 @@ An object of class `ltraj`.
 ## See also
 
 See [`rec`](https://rdrr.io/pkg/adehabitatLT/man/as.ltraj.html) for
-further details on the function and all available arguments.
+further details on the initial function.
 
 ## Author
 

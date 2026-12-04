@@ -37,7 +37,7 @@ na.omit(object, rec = FALSE, complete.steps = FALSE, ...)
 
 ## Value
 
-An `ltraj` object, without missing locations or steps.
+An object of class `ltraj`, without missing locations or steps.
 
 ## Details
 
@@ -45,6 +45,12 @@ An `ltraj` object, without missing locations or steps.
 `y`, `dx`, `dy`, `rel.angle` & `dist` is NA, while
 `complete.steps = TRUE` (defaults) only checks locations themselves (`x`
 & `y`).
+
+## See also
+
+See
+[`na.omit.ltraj`](https://rdrr.io/pkg/adehabitatLT/man/na.omit.ltraj.html)
+for further details on the initial function.
 
 ## Author
 

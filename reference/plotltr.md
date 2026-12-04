@@ -69,6 +69,10 @@ plotltr(
 
   Additional parameters to be passed to the generic function `plot`.
 
+## Value
+
+No return value, function called for graphical output.
+
 ## Details
 
 Also corrects a bug if the burst contains `infolocs`, in which case
@@ -77,7 +81,7 @@ other attributes (notably `burst` and `id`) were lost.
 ## See also
 
 See [`plotltr`](https://rdrr.io/pkg/adehabitatLT/man/plotltr.html) for
-further details on the function and all available arguments.
+further details on the initial function.
 
 ## Author
 

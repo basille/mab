@@ -147,6 +147,10 @@ plot(
 
   Arguments to be passed to the generic function `plot`.
 
+## Value
+
+No return value, function called for graphical output.
+
 ## Details
 
 It is possible to use point and line parameters globally for every
@@ -163,7 +167,7 @@ based on `infolocs`, see Examples.
 ## See also
 
 See [`plot.ltraj`](https://rdrr.io/pkg/adehabitatLT/man/plot.ltraj.html)
-for further details on the function and all available arguments.
+for further details on initial function.
 
 ## Author
 

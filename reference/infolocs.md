@@ -43,7 +43,7 @@ The data frame containing the information on the relocations.
 ## See also
 
 See [`infolocs`](https://rdrr.io/pkg/adehabitatLT/man/burst.html) for
-further details on the function and all available arguments.
+further details on the initial function.
 
 ## Author
 

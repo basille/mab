@@ -91,7 +91,7 @@ several animals (i.e., belong to the class `SpatialPointsDataFrame`).
 ## See also
 
 See [`kernelUD`](https://rdrr.io/pkg/adehabitatHR/man/kernelUD.html) for
-further details on the function.
+further details on the initial function.
 
 ## Author
 

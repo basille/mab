@@ -54,7 +54,7 @@ An object of class `ltraj`.
 ## See also
 
 See [`setNA`](https://rdrr.io/pkg/adehabitatLT/man/setNA.html) for
-further details on the function.
+further details on the initial function.
 
 ## Author
 

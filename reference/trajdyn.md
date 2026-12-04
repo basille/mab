@@ -99,7 +99,8 @@ trajdyn(
 ## Value
 
 If a `nvar` is provided, return the original ltraj with updated values
-in `infolocs(nvar)`.
+in `infolocs(nvar)`. Otherwise, no return value, function called for
+graphical output.
 
 ## Details
 
@@ -145,6 +146,11 @@ list of graphical parameters, such as
 use parameters for single steps, using as graphical parameter a list of
 vectors of length equal to each trajectory. Such information can be
 based on `infolocs`, see Example.
+
+## See also
+
+See [`trajdyn`](https://rdrr.io/pkg/adehabitatLT/man/trajdyn.html) for
+further details on initial function.
 
 ## Author
 

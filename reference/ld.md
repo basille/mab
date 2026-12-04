@@ -47,7 +47,7 @@ no locations have been removed).
 ## See also
 
 See [`ld`](https://rdrr.io/pkg/adehabitatLT/man/ld.html) for further
-details on the function and all available arguments.
+details on the initial function.
 
 ## Author
 

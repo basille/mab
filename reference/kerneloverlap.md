@@ -65,7 +65,7 @@ all pairs of animals.
 
 See
 [`kerneloverlap`](https://rdrr.io/pkg/adehabitatHR/man/kerneloverlap.html)
-for further details on the function.
+for further details on initial function.
 
 ## Author
 

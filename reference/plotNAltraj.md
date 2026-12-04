@@ -56,11 +56,15 @@ plotNAltraj(
 
   Further arguments to be passed to the generic function `plot`.
 
+## Value
+
+No return value, function called for graphical output.
+
 ## See also
 
 See
 [`plotNAltraj`](https://rdrr.io/pkg/adehabitatLT/man/showNAltraj.html)
-for further details on the function and all available arguments.
+for further details on initial function.
 
 ## Author
 

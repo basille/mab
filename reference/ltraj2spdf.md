@@ -46,7 +46,7 @@ steps on a modern computer).
 ## See also
 
 See [`ltraj2spdf`](https://rdrr.io/pkg/adehabitatLT/man/ltraj2sldf.html)
-for further details on the function and all available arguments.
+for further details on initial function.
 
 ## Author
 
