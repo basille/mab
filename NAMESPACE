@@ -15,17 +15,21 @@ export(plotNAltraj)
 export(plotltr)
 export(rec)
 export(setNA)
+export(trajdyn)
 import(adehabitatHR)
 import(adehabitatLT)
+importFrom(ade4,scatterutil.sub)
 importFrom(adehabitatHR,
   getvolumeUD,
   kernelUD
 )
 importFrom(grDevices,
+  getGraphicsEvent,
   gray,
   n2mfrow
 )
 importFrom(graphics,
+  arrows,
   image,
   lines,
   par,
@@ -51,5 +55,12 @@ importFrom(sp,
   plot,
   proj4string
 )
-importFrom(stats,na.omit)
-importFrom(utils,combn)
+importFrom(stats,
+  na.omit,
+  setNames
+)
+importFrom(utils,
+  combn,
+  select.list,
+  tail
+)

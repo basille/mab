@@ -39,7 +39,7 @@ object. See \code{\link[adehabitatLT]{setNA}} for further details on the
 function and all available arguments.
 }
 \examples{
-data(porpoise)
+data(porpoise, package = "adehabitatLT")
 foc <- porpoise[1]
 
 ## The list foc does not contain any missing value:

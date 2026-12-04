@@ -118,7 +118,7 @@
 #'         simplify = TRUE)), na.rm = FALSE)
 #'
 #' ## Using a SpatialPixelsDataFrame
-#' data(puechabonsp)
+#' data(puechabonsp, package = "adehabitatMA")
 #' plot(puechcirc, spixdf = puechabonsp$map[,1])
 #' plot(puechcirc, spixdf = puechabonsp$map[,1],
 #'     ppar = list(pch = 2, cex = .5), lpar = list(lty = 2, col = "white"),

@@ -21,7 +21,7 @@
 #'     \email{mathieu@@basille.org}
 #' @export
 #' @examples
-#' data(porpoise)
+#' data(porpoise, package = "adehabitatLT")
 #' foc <- porpoise[1]
 #'
 #' ## The list foc does not contain any missing value:

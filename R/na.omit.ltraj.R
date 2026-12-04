@@ -27,7 +27,7 @@
 #' @name na.omit.ltraj
 #' @examples
 #' ## Loading the data
-#' data(puechcirc)
+#' data(puechcirc, package = "adehabitatLT")
 #' puechcirc
 #'
 #' ## Removes NAs (and comparison with original function)

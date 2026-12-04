@@ -37,7 +37,7 @@ themselves (\code{x} & \code{y}).
 }
 \examples{
 ## Loading the data
-data(puechcirc)
+data(puechcirc, package = "adehabitatLT")
 puechcirc
 
 ## Removes NAs (and comparison with original function)

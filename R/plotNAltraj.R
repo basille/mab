@@ -27,7 +27,7 @@
 #' @export
 #' @importFrom graphics lines
 #' @examples
-#' data(puechcirc)
+#' data(puechcirc, package = "adehabitatLT")
 #' adehabitatLT::plotNAltraj(puechcirc)
 #' plotNAltraj(puechcirc, by = "id", addlines = FALSE, mfrow = c(1,
 #'     2), ppar = list(pch = 15, cex = 0.5))

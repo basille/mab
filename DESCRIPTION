@@ -1,7 +1,7 @@
 Package: mab
 Title: Movement and Habitat Analyses
 Version: 1.99
-Date: 2026-12-03
+Date: 2026-12-04
 Authors@R: c(
     person("Mathieu", "Basille", email = "mathieu@basille.org",
         role = c("aut", "cre", "cph"),
@@ -13,12 +13,15 @@ Description: A collection of functions related to movement and habitat selection
     family.
 URL: https://github.com/basille/mab, http://basille.github.io/mab/
 Depends:
+    ade4,
     adehabitatHR,
     adehabitatLT
 Imports:
     adehabitatMA,
     methods,
     sp
+Suggests:
+    tkrplot
 Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)

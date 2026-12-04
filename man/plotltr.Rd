@@ -59,7 +59,7 @@ Also corrects a bug if the burst contains \code{infolocs}, in which case
 other attributes (notably \code{burst} and \code{id}) were lost.
 }
 \examples{
-data(puechcirc)
+data(puechcirc, package = "adehabitatLT")
 
 adehabitatLT::plotltr(puechcirc, "cos(rel.angle)")
 plotltr(puechcirc, "cos(rel.angle)")

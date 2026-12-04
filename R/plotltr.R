@@ -38,7 +38,7 @@
 #' @importFrom grDevices n2mfrow
 #' @importFrom graphics lines par points
 #' @examples
-#' data(puechcirc)
+#' data(puechcirc, package = "adehabitatLT")
 #'
 #' adehabitatLT::plotltr(puechcirc, "cos(rel.angle)")
 #' plotltr(puechcirc, "cos(rel.angle)")
