@@ -48,7 +48,8 @@ An `ltraj` object, without missing locations or steps.
 
 ## Author
 
-Clement Calenge, modified by Mathieu Basille <mathieu@basille.org>.
+Initial function by Clement Calenge, modified by Mathieu Basille
+<mathieu@basille.org>.
 
 ## Examples
 

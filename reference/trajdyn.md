@@ -148,7 +148,8 @@ based on `infolocs`, see Example.
 
 ## Author
 
-Clement Calenge, modified by Mathieu Basille <mathieu@basille.org>.
+Initial function by Clement Calenge, modified by Mathieu Basille
+<mathieu@basille.org>.
 
 ## Examples
 

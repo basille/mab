@@ -64,7 +64,8 @@ for further details on the function and all available arguments.
 
 ## Author
 
-Clement Calenge, modified by Mathieu Basille <mathieu@basille.org>.
+Initial function by Clement Calenge, modified by Mathieu Basille
+<mathieu@basille.org>.
 
 ## Examples
 

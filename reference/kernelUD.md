@@ -95,7 +95,8 @@ further details on the function.
 
 ## Author
 
-Clement Calenge, modified by Mathieu Basille <mathieu@basille.org>
+Initial function by Clement Calenge, modified by Mathieu Basille
+<mathieu@basille.org>
 
 ## Examples
 
