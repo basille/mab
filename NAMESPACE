@@ -3,6 +3,7 @@
 S3method(nsubset,ltraj)
 S3method(plot,ltraj)
 S3method(stats::na.omit,ltraj)
+S3method(subset,ltraj)
 S3method(summary,kerneloverlap)
 export(as.ltraj)
 export(dl)
