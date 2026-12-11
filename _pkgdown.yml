@@ -17,6 +17,10 @@ reference:
   - rec
   - setNA
   - trajdyn
+- title: Dealing with movement
+  desc: Utilities for movement analyses
+- contents:
+  - nsubset.ltraj
 - title: Computing home ranges
   desc: Modifications of functions from adehabitatHR
 - contents:
