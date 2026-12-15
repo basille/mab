@@ -49,6 +49,8 @@ Utilities for movement analyses
 
 - [`nsubset()`](http://basille.github.io/mab/reference/nsubset.ltraj.md)
   : Subset a trajectory by frequency of relocations or bursts
+- [`rdSteps()`](http://basille.github.io/mab/reference/rdSteps.md) :
+  Draw random steps from trajectories
 - [`subset(`*`<ltraj>`*`)`](http://basille.github.io/mab/reference/subset.ltraj.md)
   : Subset a trajectory based on associated data
 
