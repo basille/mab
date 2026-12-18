@@ -28,7 +28,6 @@
 #'     \email{mathieu@@basille.org}
 #' @export
 #' @importFrom methods slot
-#' @importFrom adehabitatHR getvolumeUD kernelUD
 #' @importFrom sp coordinates gridparameters
 #' @examples
 #' ## Prepare the data:

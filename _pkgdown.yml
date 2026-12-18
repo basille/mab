@@ -2,6 +2,12 @@ url: http://basille.github.io/mab/
 template:
   bootstrap: 5
 reference:
+- title: Dealing with movement
+  desc: Utilities for movement analyses
+- contents:
+  - nsubset.ltraj
+  - rdSteps
+  - subset.ltraj
 - title: Working with ltraj
   desc: Modifications of functions from adehabitatLT
 - contents:
@@ -17,12 +23,6 @@ reference:
   - rec
   - setNA
   - trajdyn
-- title: Dealing with movement
-  desc: Utilities for movement analyses
-- contents:
-  - nsubset.ltraj
-  - rdSteps
-  - subset.ltraj
 - title: Computing home ranges
   desc: Modifications of functions from adehabitatHR
 - contents:
