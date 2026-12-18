@@ -1,5 +1,16 @@
 # Package index
 
+## Dealing with movement
+
+Utilities for movement analyses
+
+- [`nsubset()`](http://basille.github.io/mab/reference/nsubset.ltraj.md)
+  : Subset a trajectory by frequency of relocations or bursts
+- [`rdSteps()`](http://basille.github.io/mab/reference/rdSteps.md) :
+  Draw random steps from trajectories
+- [`subset(`*`<ltraj>`*`)`](http://basille.github.io/mab/reference/subset.ltraj.md)
+  : Subset a trajectory based on associated data
+
 ## Working with ltraj
 
 Modifications of functions from adehabitatLT
@@ -42,17 +53,6 @@ Modifications of functions from adehabitatLT
 - [`trajdyn()`](http://basille.github.io/mab/reference/trajdyn.md) :
 
   Interactive Display of Objects of Class `ltraj`
-
-## Dealing with movement
-
-Utilities for movement analyses
-
-- [`nsubset()`](http://basille.github.io/mab/reference/nsubset.ltraj.md)
-  : Subset a trajectory by frequency of relocations or bursts
-- [`rdSteps()`](http://basille.github.io/mab/reference/rdSteps.md) :
-  Draw random steps from trajectories
-- [`subset(`*`<ltraj>`*`)`](http://basille.github.io/mab/reference/subset.ltraj.md)
-  : Subset a trajectory based on associated data
 
 ## Computing home ranges
 
